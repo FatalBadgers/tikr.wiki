@@ -1,1 +1,1 @@
-Welcome to the tikr wiki!
+A new social network for developers and recruiters that streamlines the job search and recruiting process for developers by providing transparent and reliable information about what skills developers have, and what skills recruiters are looking for. Information is pulled from and verified by a user's GitHub account, which is the only way for a developer to register. Recruiters register separately.
