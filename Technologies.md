@@ -15,3 +15,5 @@
 ## [Passport](http://passportjs.org/)
 
 ## [Angular](https://angularjs.org/)
+
+## [Slack](https://slack.com/)
