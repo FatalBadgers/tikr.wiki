@@ -1,1 +1,5 @@
 Welcome to the tikr wiki!
+
+[About](https://github.com/tikr/tikr/wiki/About)
+
+[Current Features](https://github.com/tikr/tikr/wiki/Current-Features)
