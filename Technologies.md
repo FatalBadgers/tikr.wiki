@@ -30,7 +30,7 @@ An open-source web application framework maintained by Google and a community of
 ## [Slack](https://slack.com/)
 Real-time messaging, archiving and search for modern teams.
 
-## [Travis-CI](https://travis-ci.org/)
+## [Travis CI](https://travis-ci.org/)
 A hosted, distributed continuous integration service used to build and test projects hosted at GitHub.
 
 ## [NPM](https://www.npmjs.com/)
