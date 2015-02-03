@@ -1,4 +1,4 @@
-Welcome to the tikr wiki!
+## Welcome to the Tikr Wiki!
 
 [About](https://github.com/tikr/tikr/wiki/About)
 
