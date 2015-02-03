@@ -22,6 +22,7 @@
 * An app that you could log in with linkedIn or github developer social network
 * A social network for developers
 * Link to a repo with an app that you have worked on to verify your endorsements
+* A developer social network where all endorsements are verified with GitHub
 
 ## Name Brainstorming:
 * DevHub
@@ -41,8 +42,6 @@
 * GitWithIt
 * **GitTogether**
 * **Pagoda**
-
-A developer social network where all endorsements are verified with GitHub
 
 ## Define MVP: Cool features stage
 * Login with GitHub
