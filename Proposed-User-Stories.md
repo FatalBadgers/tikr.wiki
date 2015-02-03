@@ -33,11 +33,6 @@
 * Click on “Follow [USER] on GitHub” to follow them on GitHub.
 * Click on “Connect to [USER] on LinkedIn” to send a connection request to them on LinkedIn.
 
-#### Deployment (organizations are a subset of users):
-* Stick with Heroku?
-* _As an organization, I should be able to…_
-  * Allow users to be part of my organization.
-
 #### Deployment:
 * Stick with Heroku? AWS?
 * Staging server? Or just production server?
