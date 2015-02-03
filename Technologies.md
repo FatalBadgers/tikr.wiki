@@ -5,7 +5,7 @@
 * [Waffle](https://waffle.io/tikr/tikr) Shows your GitHub Issues and Pull Requests in real time.
 
 * [GitHub](https://github.com/) Revision control and source code management.
-* [GitHub API](https://developer.github.com/v3/)
+* [GitHub API](https://developer.github.com/v3/) Use to connect users to GitHub
 
 * [Yeoman](http://yeoman.io/) Scaffolding tool for modern webapps.
 
