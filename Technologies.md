@@ -29,5 +29,4 @@
 
 * [Nodemon](http://nodemon.io/) We use nodemon instead of node to run the code. The process automatically restarts on code changes.
 
-## [C3.js](http://c3js.org/samples/chart_donut.html)
-Reusable chart library.
+* [C3.js](http://c3js.org/samples/chart_donut.html) Reusable chart library.
