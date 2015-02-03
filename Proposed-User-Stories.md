@@ -33,11 +33,11 @@
 * Click on “Follow [USER] on GitHub” to follow them on GitHub.
 * Click on “Connect to [USER] on LinkedIn” to send a connection request to them on LinkedIn.
 
-#### Deployment:
+#### Go to www... to see app (Deployment):
 * Stick with Heroku? AWS?
 * Staging server? Or just production server?
 
-#### CI:
+#### Not experience bugs (CI):
 * Circle CI? Travis? None?
 * Code coverage?
 
