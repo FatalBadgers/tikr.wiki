@@ -43,5 +43,5 @@ Bower offers a generic, unopinionated solution to the problem of front-end packa
 ## [Nodemon](http://nodemon.io/)
 Just use nodemon instead of node to run your code, and now your process will automatically restart when your code changes.
 
-## [C3JS](http://c3js.org/samples/chart_donut.html)
+## [C3.js](http://c3js.org/samples/chart_donut.html)
 Reusable chart library.
