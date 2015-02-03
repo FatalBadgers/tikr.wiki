@@ -3,11 +3,12 @@
 ## [MadEye](https://madeye.io/)
 A collaborative web editor backed by your filesystem.
 
-## [Waffle](https://waffle.io/)
+## [Waffle](https://waffle.io/tikr/tikr)
 Shows your GitHub Issues and Pull Requests in real time.
 
 ## [GitHub](https://github.com/)
 Revision control and source code management.
+[GitHub API](https://developer.github.com/v3/)
 
 ## [Yeoman](http://yeoman.io/)
 Scaffolding tool for modern webapps.
@@ -30,7 +31,7 @@ An open-source web application framework maintained by Google and a community of
 ## [Slack](https://slack.com/)
 Real-time messaging, archiving and search for modern teams.
 
-## [Travis CI](https://travis-ci.org/)
+## [Travis CI](https://travis-ci.org/tikr/tikr)
 A hosted, distributed continuous integration service used to build and test projects hosted at GitHub.
 
 ## [NPM](https://www.npmjs.com/)
@@ -41,3 +42,6 @@ Bower offers a generic, unopinionated solution to the problem of front-end packa
 
 ## [Nodemon](http://nodemon.io/)
 Just use nodemon instead of node to run your code, and now your process will automatically restart when your code changes.
+
+## [C3JS](http://c3js.org/samples/chart_donut.html)
+Reusable chart library.
