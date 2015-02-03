@@ -1,7 +1,7 @@
 ## Welcome to the Tikr Wiki!
 
-[About](https://github.com/tikr/tikr/wiki/About)
+[About](https://github.com/FatalBadgers/tikr/wiki/About)
 
-[Current Features](https://github.com/tikr/tikr/wiki/Current-Features)
+[Current Features](https://github.com/FatalBadgers/tikr/wiki/Current-Features)
 
-[Technologies](https://github.com/tikr/tikr/wiki/Technologies)
+[Technologies](https://github.com/FatalBadgers/tikr/wiki/Technologies)
